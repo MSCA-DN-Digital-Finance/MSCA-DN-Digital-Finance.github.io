@@ -387,6 +387,12 @@
       "title": "Do Investors Buy Innovation: Market Responses to Ethereum Development Milestones",
       "irp_numbers": "7",
       "year": "2026"
+    },
+    {
+      "id": "zenodo-24469998",
+      "title": "AI-Based Financial Recommender Systems: A Systematic Review of Methods, Evaluation Practices, and Open Challenges",
+      "irp_numbers": "4",
+      "year": "2026"
     }
   ],
   "working_papers": [
@@ -419,6 +425,42 @@
       "title": "Applications of Interpretable and Explainable Machine Learning in Insurance Pricing",
       "irp_numbers": "16",
       "year": "2026"
+    },
+    {
+      "id": "evaluating-explainable-artificial-intelligence-methods-for-financial-time-series-forecasting",
+      "title": "Evaluating Explainable Artificial Intelligence Methods for Financial Time Series Forecasting",
+      "irp_numbers": "16",
+      "year": "2027"
+    },
+    {
+      "id": "can-large-language-models-construct-risk-appropriate-and-efficient-portfolios",
+      "title": "Can Large Language Models Construct Risk-Appropriate and Efficient Portfolios?",
+      "irp_numbers": "16;4",
+      "year": "2027"
+    },
+    {
+      "id": "developing-a-scale-of-public-explanation-needs-for-ai-assisted-financial-applications",
+      "title": "Developing a Scale of Public Explanation Needs for AI-Assisted Financial Applications",
+      "irp_numbers": "9",
+      "year": ""
+    },
+    {
+      "id": "more-than-a-shap-chart-a-ground-up-evaluation-criteria-for-financial-supervisors",
+      "title": "“More than a SHAP chart”: A Ground-Up Evaluation Criteria for Financial Supervisors",
+      "irp_numbers": "9",
+      "year": ""
+    },
+    {
+      "id": "reciprocity-propensity-scores-an-ml-based-framework-for-non-monetary-economies",
+      "title": "Reciprocity Propensity Scores: An ML-based Framework for Non-monetary Economies",
+      "irp_numbers": "9",
+      "year": ""
+    },
+    {
+      "id": "explainable-ai-is-a-deadend-the-case-for-open-access-mandates-and-copyleft-ai",
+      "title": "Explainable AI is a deadend: The Case for Open-Access Mandates and CopyLeft AI",
+      "irp_numbers": "9",
+      "year": ""
     }
   ],
   "software": [
