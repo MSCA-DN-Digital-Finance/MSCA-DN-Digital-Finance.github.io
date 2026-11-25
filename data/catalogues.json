@@ -293,12 +293,6 @@
       "year": "2026"
     },
     {
-      "id": "zenodo-24275447",
-      "title": "Decarbonizing the S&P 500: Sectoral Trade-offs Under Tracking-Error Constraints",
-      "irp_numbers": "17",
-      "year": "2026"
-    },
-    {
       "id": "zenodo-24277473",
       "title": "Causal Analysis for Time Series Foundation Models",
       "irp_numbers": "1",
@@ -392,6 +386,12 @@
       "id": "zenodo-24469998",
       "title": "AI-Based Financial Recommender Systems: A Systematic Review of Methods, Evaluation Practices, and Open Challenges",
       "irp_numbers": "4",
+      "year": "2026"
+    },
+    {
+      "id": "zenodo-24470153",
+      "title": "Decarbonizing the S&P 500: Sectoral Trade-offs Under Tracking-Error Constraints",
+      "irp_numbers": "17",
       "year": "2026"
     }
   ],
