@@ -399,6 +399,12 @@
       "title": "Decarbonizing the S&P 500: sectoral trade-offs under tracking-error constraints",
       "irp_numbers": "17",
       "year": "2026"
+    },
+    {
+      "id": "zenodo-25227958",
+      "title": "ReSHAP: A Redundancy-Weighted Generalization of Shapley Attribution - Extended Version",
+      "irp_numbers": "16",
+      "year": "2026"
     }
   ],
   "working_papers": [
