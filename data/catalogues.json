@@ -741,6 +741,12 @@
       "year": ""
     },
     {
+      "id": "quantlet-1496159474",
+      "title": "US_MacroRelease_HPT_Analysis_Public",
+      "irp_numbers": "12",
+      "year": ""
+    },
+    {
       "id": "zenodo-17232553",
       "title": "Code and Data for Reinforcement Learning in Finance: From Current Practice to Standards and Frameworks",
       "irp_numbers": "1",
@@ -750,6 +756,12 @@
       "id": "zenodo-18338843",
       "title": "MSCA-DN-Digital-Finance/stablecoin-onchain-data: DeFi hourly datasets data-2026-02-02",
       "irp_numbers": "14",
+      "year": ""
+    },
+    {
+      "id": "zenodo-25197533",
+      "title": "Resolving the Duplicate-Feature Paradox with ReSHAP: A Redundancy-Weighted Generalization of Shapley Attribution — Code and Experiments",
+      "irp_numbers": "16",
       "year": ""
     }
   ]
